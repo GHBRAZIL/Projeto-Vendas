@@ -22,8 +22,8 @@ namespace ProjetoVenda.formulario
             string usuario = this.txtUsuario.Text;
             string senha = this.txtSenha.Text;
 
-            
-            if( FuncionarioControle.autenticar(usuario, senha))
+
+            if (FuncionarioControle.autenticar(usuario, senha))
             {
                 this.DialogResult = DialogResult.OK;
                 this.Close();
@@ -37,7 +37,16 @@ namespace ProjetoVenda.formulario
                     MessageBoxIcon.Error);
             }
 
-            
+
+
+        }
+
+        private void txtSenha_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (e.KeyChar == 13)
+            {
+                this.btnEntrar_Click(this, EventArgs.Empty);
+            }
 
         }
     }

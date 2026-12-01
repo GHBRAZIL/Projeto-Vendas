@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmPrincipal));
-            lblUsername = new Label();
             btnCadFuncionario = new Button();
             btnCadProduto = new Button();
             panel2 = new Panel();
@@ -38,6 +37,7 @@
             btnSair = new Button();
             flowLayoutPanel2 = new FlowLayoutPanel();
             btnCadVenda = new Button();
+            btnRelatorio = new Button();
             pictureBox1 = new PictureBox();
             panel1 = new Panel();
             lblTitulo = new Label();
@@ -49,22 +49,13 @@
             panel1.SuspendLayout();
             SuspendLayout();
             // 
-            // lblUsername
-            // 
-            lblUsername.AutoSize = true;
-            lblUsername.Location = new Point(3, 252);
-            lblUsername.Name = "lblUsername";
-            lblUsername.Size = new Size(97, 15);
-            lblUsername.TabIndex = 0;
-            lblUsername.Text = "nome do usuario";
-            // 
             // btnCadFuncionario
             // 
             btnCadFuncionario.Font = new Font("Segoe UI", 16F);
             btnCadFuncionario.Image = Properties.Resources.funcionariopng_32x32;
-            btnCadFuncionario.Location = new Point(3, 167);
+            btnCadFuncionario.Location = new Point(3, 164);
             btnCadFuncionario.Name = "btnCadFuncionario";
-            btnCadFuncionario.Size = new Size(133, 82);
+            btnCadFuncionario.Size = new Size(133, 72);
             btnCadFuncionario.TabIndex = 1;
             btnCadFuncionario.Text = "Funcionario";
             btnCadFuncionario.TextImageRelation = TextImageRelation.TextAboveImage;
@@ -78,7 +69,7 @@
             btnCadProduto.Image = Properties.Resources.produtos_de_higiene;
             btnCadProduto.Location = new Point(3, 3);
             btnCadProduto.Name = "btnCadProduto";
-            btnCadProduto.Size = new Size(133, 78);
+            btnCadProduto.Size = new Size(133, 75);
             btnCadProduto.TabIndex = 2;
             btnCadProduto.Text = "Produtos";
             btnCadProduto.TextImageRelation = TextImageRelation.TextAboveImage;
@@ -87,7 +78,7 @@
             // 
             // panel2
             // 
-            panel2.BackColor = SystemColors.ActiveCaption;
+            panel2.BackColor = Color.FromArgb(0, 74, 141);
             panel2.Controls.Add(flowLayoutPanel1);
             panel2.Controls.Add(flowLayoutPanel2);
             panel2.Controls.Add(pictureBox1);
@@ -95,7 +86,7 @@
             panel2.Location = new Point(0, 0);
             panel2.Name = "panel2";
             panel2.Padding = new Padding(4);
-            panel2.Size = new Size(154, 579);
+            panel2.Size = new Size(154, 657);
             panel2.TabIndex = 4;
             // 
             // flowLayoutPanel1
@@ -104,7 +95,7 @@
             flowLayoutPanel1.Controls.Add(btnSair);
             flowLayoutPanel1.Dock = DockStyle.Bottom;
             flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel1.Location = new Point(4, 405);
+            flowLayoutPanel1.Location = new Point(4, 483);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
             flowLayoutPanel1.Size = new Size(146, 170);
             flowLayoutPanel1.TabIndex = 6;
@@ -140,18 +131,18 @@
             flowLayoutPanel2.Controls.Add(btnCadProduto);
             flowLayoutPanel2.Controls.Add(btnCadVenda);
             flowLayoutPanel2.Controls.Add(btnCadFuncionario);
-            flowLayoutPanel2.Controls.Add(lblUsername);
+            flowLayoutPanel2.Controls.Add(btnRelatorio);
             flowLayoutPanel2.Dock = DockStyle.Fill;
             flowLayoutPanel2.Location = new Point(4, 84);
             flowLayoutPanel2.Name = "flowLayoutPanel2";
-            flowLayoutPanel2.Size = new Size(146, 491);
+            flowLayoutPanel2.Size = new Size(146, 569);
             flowLayoutPanel2.TabIndex = 7;
             // 
             // btnCadVenda
             // 
             btnCadVenda.Font = new Font("Segoe UI", 16F);
             btnCadVenda.Image = Properties.Resources.venda;
-            btnCadVenda.Location = new Point(3, 87);
+            btnCadVenda.Location = new Point(3, 84);
             btnCadVenda.Name = "btnCadVenda";
             btnCadVenda.Size = new Size(133, 74);
             btnCadVenda.TabIndex = 5;
@@ -159,6 +150,19 @@
             btnCadVenda.TextImageRelation = TextImageRelation.TextAboveImage;
             btnCadVenda.UseVisualStyleBackColor = true;
             btnCadVenda.Click += btnCadVenda_Click;
+            // 
+            // btnRelatorio
+            // 
+            btnRelatorio.Font = new Font("Segoe UI", 16F);
+            btnRelatorio.Image = Properties.Resources.funcionariopng_32x32;
+            btnRelatorio.Location = new Point(3, 242);
+            btnRelatorio.Name = "btnRelatorio";
+            btnRelatorio.Size = new Size(133, 72);
+            btnRelatorio.TabIndex = 6;
+            btnRelatorio.Text = "Relatório";
+            btnRelatorio.TextImageRelation = TextImageRelation.TextAboveImage;
+            btnRelatorio.UseVisualStyleBackColor = true;
+            btnRelatorio.Click += btnRelatorio_Click;
             // 
             // pictureBox1
             // 
@@ -177,7 +181,7 @@
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(154, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(716, 80);
+            panel1.Size = new Size(762, 80);
             panel1.TabIndex = 5;
             // 
             // lblTitulo
@@ -186,7 +190,7 @@
             lblTitulo.Font = new Font("Segoe UI Semibold", 26F, FontStyle.Bold);
             lblTitulo.Location = new Point(0, 0);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(716, 80);
+            lblTitulo.Size = new Size(762, 80);
             lblTitulo.TabIndex = 0;
             lblTitulo.Text = "Titulo da Tela";
             lblTitulo.TextAlign = ContentAlignment.MiddleCenter;
@@ -196,14 +200,14 @@
             painelPrincipal.Dock = DockStyle.Fill;
             painelPrincipal.Location = new Point(154, 80);
             painelPrincipal.Name = "painelPrincipal";
-            painelPrincipal.Size = new Size(716, 499);
+            painelPrincipal.Size = new Size(762, 577);
             painelPrincipal.TabIndex = 6;
             // 
             // frmPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(870, 579);
+            ClientSize = new Size(916, 657);
             Controls.Add(painelPrincipal);
             Controls.Add(panel1);
             Controls.Add(panel2);
@@ -214,15 +218,12 @@
             panel2.ResumeLayout(false);
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel2.ResumeLayout(false);
-            flowLayoutPanel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             panel1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
         #endregion
-
-        private Label lblUsername;
         private Button btnCadFuncionario;
         private Button btnCadProduto;
         private Panel panel2;
@@ -235,5 +236,6 @@
         private PictureBox pictureBox1;
         private FlowLayoutPanel flowLayoutPanel1;
         private FlowLayoutPanel flowLayoutPanel2;
+        private Button btnRelatorio;
     }
 }

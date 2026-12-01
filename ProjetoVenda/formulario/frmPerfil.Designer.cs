@@ -46,10 +46,12 @@
             groupBox3 = new GroupBox();
             txtUsuario = new TextBox();
             label7 = new Label();
+            flowLayoutPanel1 = new FlowLayoutPanel();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
+            flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
             // 
             // label1
@@ -150,10 +152,12 @@
             // 
             // pictureBox1
             // 
+            pictureBox1.Dock = DockStyle.Left;
             pictureBox1.Image = Properties.Resources.iconeUsuario;
-            pictureBox1.Location = new Point(30, 29);
+            pictureBox1.Location = new Point(3, 3);
+            pictureBox1.MinimumSize = new Size(168, 157);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(168, 170);
+            pictureBox1.Size = new Size(168, 157);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 12;
             pictureBox1.TabStop = false;
@@ -181,7 +185,8 @@
             groupBox2.Controls.Add(txtNome);
             groupBox2.Controls.Add(txtTelefone);
             groupBox2.Controls.Add(label2);
-            groupBox2.Location = new Point(217, 29);
+            groupBox2.Dock = DockStyle.Fill;
+            groupBox2.Location = new Point(177, 3);
             groupBox2.Name = "groupBox2";
             groupBox2.Size = new Size(524, 157);
             groupBox2.TabIndex = 14;
@@ -216,15 +221,24 @@
             label7.TabIndex = 12;
             label7.Text = "txtUsuario";
             // 
+            // flowLayoutPanel1
+            // 
+            flowLayoutPanel1.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            flowLayoutPanel1.Controls.Add(pictureBox1);
+            flowLayoutPanel1.Controls.Add(groupBox2);
+            flowLayoutPanel1.Location = new Point(30, 12);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Size = new Size(713, 190);
+            flowLayoutPanel1.TabIndex = 16;
+            // 
             // frmPerfil
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(753, 594);
+            ClientSize = new Size(1070, 735);
+            Controls.Add(flowLayoutPanel1);
             Controls.Add(groupBox3);
-            Controls.Add(groupBox2);
             Controls.Add(groupBox1);
-            Controls.Add(pictureBox1);
             Name = "frmPerfil";
             Text = "Perfil";
             Load += frmPerfil_Load;
@@ -235,6 +249,7 @@
             groupBox2.PerformLayout();
             groupBox3.ResumeLayout(false);
             groupBox3.PerformLayout();
+            flowLayoutPanel1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -258,5 +273,6 @@
         private GroupBox groupBox3;
         private Label label7;
         private TextBox txtUsuario;
+        private FlowLayoutPanel flowLayoutPanel1;
     }
 }

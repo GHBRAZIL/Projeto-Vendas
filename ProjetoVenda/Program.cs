@@ -12,10 +12,10 @@ namespace ProjetoVenda
         static void Main()
         {
             QuestPDF.Settings.License = LicenseType.Community;
-
             ApplicationConfiguration.Initialize();
-            //Application.Run(new frmCadastroVenda());
-            Relatorio relatorio = new Relatorio();
+
+            //Application.Run(new frmRelatorio());
+            //Relatorio relatorio = new Relatorio();
             //List<Item> itens = new List<Item>();
             //itens.Add(
             //    new Item
@@ -27,14 +27,14 @@ namespace ProjetoVenda
             //);
             //var documento = relatorio.gerarNota(itens);
             //relatorio.salvarPdf(documento);
-            VendaControle vendaControle = new VendaControle();
-            List<Venda> lista = vendaControle.listarVendaMes(10, 2026);
-            var documento = relatorio.gerarRelatorioMensal(lista);
-            relatorio.salvarPdf(documento);
+            //VendaControle vendaControle = new VendaControle();
+            //List<Venda> lista = vendaControle.listarVendaMes(12, 2026);
+            //var documento = relatorio.gerarRelatorioMensal(lista);
+            //relatorio.salvarPdf(documento);
 
 
 
-            while (false)
+            while (true)
             {
                 using (frmLogin login = new frmLogin())
                 {

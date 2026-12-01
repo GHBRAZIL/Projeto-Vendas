@@ -32,12 +32,13 @@
             txtUsuario = new TextBox();
             txtSenha = new TextBox();
             btnEntrar = new Button();
-            lblInfo = new Label();
+            pictureBox1 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // txtUsuario
             // 
-            txtUsuario.Location = new Point(39, 34);
+            txtUsuario.Location = new Point(46, 202);
             txtUsuario.Name = "txtUsuario";
             txtUsuario.PlaceholderText = "Usuario";
             txtUsuario.Size = new Size(229, 23);
@@ -46,17 +47,18 @@
             // 
             // txtSenha
             // 
-            txtSenha.Location = new Point(39, 99);
+            txtSenha.Location = new Point(46, 250);
             txtSenha.Name = "txtSenha";
             txtSenha.PasswordChar = '*';
             txtSenha.PlaceholderText = "Senha";
             txtSenha.Size = new Size(229, 23);
             txtSenha.TabIndex = 1;
             txtSenha.TextAlign = HorizontalAlignment.Center;
+            txtSenha.KeyPress += txtSenha_KeyPress;
             // 
             // btnEntrar
             // 
-            btnEntrar.Location = new Point(119, 160);
+            btnEntrar.Location = new Point(125, 292);
             btnEntrar.Name = "btnEntrar";
             btnEntrar.Size = new Size(75, 35);
             btnEntrar.TabIndex = 2;
@@ -64,21 +66,22 @@
             btnEntrar.UseVisualStyleBackColor = true;
             btnEntrar.Click += btnEntrar_Click;
             // 
-            // lblInfo
+            // pictureBox1
             // 
-            lblInfo.AutoSize = true;
-            lblInfo.Location = new Point(130, 215);
-            lblInfo.Name = "lblInfo";
-            lblInfo.Size = new Size(38, 15);
-            lblInfo.TabIndex = 3;
-            lblInfo.Text = "label1";
+            pictureBox1.Image = Properties.Resources.iconeUsuario;
+            pictureBox1.Location = new Point(46, 12);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(229, 162);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 3;
+            pictureBox1.TabStop = false;
             // 
             // frmLogin
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(326, 300);
-            Controls.Add(lblInfo);
+            ClientSize = new Size(326, 406);
+            Controls.Add(pictureBox1);
             Controls.Add(btnEntrar);
             Controls.Add(txtSenha);
             Controls.Add(txtUsuario);
@@ -89,6 +92,7 @@
             Name = "frmLogin";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Login";
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -98,6 +102,6 @@
         private TextBox txtUsuario;
         private TextBox txtSenha;
         private Button btnEntrar;
-        private Label lblInfo;
+        private PictureBox pictureBox1;
     }
 }

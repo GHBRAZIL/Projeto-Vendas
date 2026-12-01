@@ -29,6 +29,7 @@ namespace ProjetoVenda.formulario
             if (!adm)
             {
                 this.btnCadFuncionario.Visible = false;
+                this.btnRelatorio.Visible = false;
             }
         }
 
@@ -78,6 +79,12 @@ namespace ProjetoVenda.formulario
         private void btnCadVenda_Click(object sender, EventArgs e)
         {
             frmCadastroVenda frm = new frmCadastroVenda();
+            exibirFormulario(frm);
+        }
+
+        private void btnRelatorio_Click(object sender, EventArgs e)
+        {
+            frmRelatorio frm = new frmRelatorio();
             exibirFormulario(frm);
         }
     }
